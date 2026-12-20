@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Di — Product Design & Engineering</title>
+  <meta name="description" content="Daniel Di — mechanical engineer turned software product designer. I design products from zero and ship them to real users." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236ee7b7'/><text x='50' y='66' font-size='50' text-anchor='middle' font-family='Arial' font-weight='700' fill='%230b0f14'>DD</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">DD<span>.</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow reveal">Hi, I'm Daniel Di</p>
+        <h1 class="reveal">I design products<br />and ship them.</h1>
+        <h2 class="hero-sub reveal">Mechanical engineer → software product designer</h2>
+        <p class="hero-text reveal">
+          I take ideas from zero to something real people use — a live Roblox game, an AI agent
+          that runs my job search, a card-counting trainer. I decide what to build and why,
+          and I use AI tools to build it fast.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#work" class="btn">See my work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <div class="container">
+        <h3 class="section-title reveal"><span>01.</span> Selected work</h3>
+
+        <!-- Featured: Roblox game -->
+        <article class="card featured reveal">
+          <div class="featured-head">
+            <span class="badge badge-live">● Live</span>
+            <span class="kind">Game · Roblox</span>
+          </div>
+          <h4>My Roblox game</h4>
+          <div class="stat-row">
+            <div class="stat"><strong>~60</strong><span>players on day one</span></div>
+            <div class="stat"><strong>1</strong><span>ad to get them</span></div>
+          </div>
+          <dl class="story">
+            <div><dt>Problem</dt><dd>Add the player need or gap the game was designed around.</dd></div>
+            <div><dt>What I built</dt><dd>A live multiplayer game on Roblox, designed and launched by me, built with AI coding tools.</dd></div>
+            <div><dt>Result</dt><dd>About 60 players joined on launch day from a single ad. I'm now using the analytics to find where players drop off and iterate.</dd></div>
+          </dl>
+          <!-- <a href="ROBLOX_GAME_URL" class="btn btn-small" target="_blank" rel="noopener">Play it →</a> -->
+        </article>
+
+        <div class="projects-grid">
+          <article class="card project reveal">
+            <div class="featured-head">
+              <span class="badge">Working</span>
+              <span class="kind">AI agent</span>
+            </div>
+            <h4>Job hunt agent</h4>
+            <dl class="story">
+              <div><dt>Problem</dt><dd>Job searching is repetitive, scattered work.</dd></div>
+              <div><dt>What I built</dt><dd>An AI agent that automates the parts of my own job hunt I kept repeating.</dd></div>
+              <div><dt>Result</dt><dd>A working tool I use for my own search.</dd></div>
+            </dl>
+          </article>
+
+          <article class="card project reveal">
+            <div class="featured-head">
+              <span class="badge">In progress</span>
+              <span class="kind">Web app</span>
+            </div>
+            <h4>Edge — card counting trainer</h4>
+            <dl class="story">
+              <div><dt>Problem</dt><dd>Practicing card counting needs fast, repeatable drills.</dd></div>
+              <div><dt>What I built</dt><dd>A small, polished, clickable trainer for drilling counts.</dd></div>
+              <div><dt>Next</dt><dd>Putting it online and getting real people using it.</dd></div>
+            </dl>
+          </article>
+
+          <article class="card project reveal">
+            <div class="featured-head">
+              <span class="badge">Shipped</span>
+              <span class="kind">Hardware + software</span>
+            </div>
+            <h4>Bone healing monitor · UTDesign</h4>
+            <dl class="story">
+              <div><dt>Problem</dt><dd>Physicians spend a lot of time tracking how a subtrochanteric fracture is healing.</dd></div>
+              <div><dt>What I built</dt><dd>A real-time monitoring prototype with a cross-functional team: CREO design, 3D-printed casings, and a FastAPI platform for physicians.</dd></div>
+              <div><dt>Result</dt><dd>Cut fracture tracking time by up to 75% in testing, with design verification and validation testing done.</dd></div>
+            </dl>
+          </article>
+
+          <article class="card project reveal">
+            <div class="featured-head">
+              <span class="badge">Running</span>
+              <span class="kind">Infrastructure</span>
+            </div>
+            <h4>Self-hosted home server</h4>
+            <dl class="story">
+              <div><dt>Problem</dt><dd>I wanted my own cloud — files, photos and media — without subscriptions.</dd></div>
+              <div><dt>What I built</dt><dd>An Ubuntu server on repurposed hardware running Nextcloud, Immich and Jellyfin in Docker on 8 TB of storage.</dd></div>
+              <div><dt>Result</dt><dd>Secure remote access from any device over Tailscale.</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <p class="ai-note reveal">
+          A note on how I build: I use AI tools like Claude Code to write much of the code. The
+          product decisions — what to build, for whom, and why — are mine.
+        </p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about">
+        <div class="about-text reveal">
+          <h3 class="section-title"><span>02.</span> About me</h3>
+          <p>
+            I studied mechanical engineering at UT Dallas, where I designed parts in CREO,
+            3D-printed prototypes and helped build a medical device from a blank page.
+          </p>
+          <p>
+            Since then I've worked as a controls engineer on SCADA systems for oil and gas and on
+            building automation for a data center. The part I enjoyed most was building tools
+            people actually use — like a sensor-setup flow that saved technicians up to 45% of their time.
+          </p>
+          <p>
+            Now I'm moving into software product design: finding a real problem, deciding what
+            to build, shipping it, and learning from what users actually do.
+          </p>
+        </div>
+        <div class="about-photo reveal">
+          <div class="photo-frame">
+            <!-- Replace with: <img src="photo.jpg" alt="Daniel Di" /> -->
+            <div class="photo-placeholder">DD</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h3 class="section-title reveal"><span>03.</span> Experience</h3>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Sep 2026 — Present</div>
+            <div class="timeline-body">
+              <h4>Systems Engineer <span>@ RoviSys Building Technologies</span></h4>
+              <ul>
+                <li>Brought electrical equipment skids online with the Ignition SCADA platform during factory witness testing for a data center project.</li>
+                <li>Wrote technical documentation on building management system components and network architecture.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Oct 2024 — Jun 2026</div>
+            <div class="timeline-body">
+              <h4>Associate Controls Engineer <span>@ Wunderlich-Malec Engineering</span></h4>
+              <ul>
+                <li>Redesigned the sensor-profile and TagPath builder flow in Ignition Perspective for ExxonMobil's SiteSync, saving technicians up to 45% of setup time.</li>
+                <li>Contributed to a SiteSync effort projected to deliver about $55M in cost savings.</li>
+                <li>Set up real-time data pipelines with MQTT, OPC UA and LoRaWAN sensors.</li>
+                <li>Tested and validated Chevron's SCADA modernization, comparing live data between legacy and new systems.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Graduated May 2024</div>
+            <div class="timeline-body">
+              <h4>B.S. Mechanical Engineering <span>@ UT Dallas</span></h4>
+              <ul>
+                <li>Senior design (UTDesign): bone-healing monitor prototype.</li>
+                <li>CAD projects in CREO Parametric with GD&amp;T, and mechanical systems analysis.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h3 class="section-title reveal"><span>04.</span> Skills</h3>
+        <div class="skills-grid">
+          <div class="card reveal">
+            <h4>Product &amp; design</h4>
+            <div class="tags">
+              <span>Product design</span><span>Prototyping</span><span>3D printing</span>
+              <span>CREO Parametric</span><span>GD&amp;T</span><span>Design verification</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h4>Software</h4>
+            <div class="tags">
+              <span>Python</span><span>FastAPI</span><span>C/C++</span><span>SQLite</span>
+              <span>AI-assisted dev</span><span>Claude Code</span><span>Roblox</span>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h4>Systems</h4>
+            <div class="tags">
+              <span>Ignition SCADA</span><span>MQTT</span><span>OPC UA</span>
+              <span>Docker</span><span>Ubuntu Server</span><span>Tailscale</span>
+            </div>
+          </div>
+        </div>
+        <p class="skills-foot reveal">
+          Ignition Core certified · English, Cantonese (limited working), Japanese (elementary)
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container reveal">
+        <h3 class="section-title center"><span>05.</span> Get in touch</h3>
+        <p class="contact-text">
+          I'm looking for product design and product-minded engineering roles. If you're
+          building something and want someone who ships, let's talk.
+        </p>
+        <a href="mailto:danield712@gmail.com" class="btn btn-large">Say hello</a>
+        <div class="socials">
+          <a href="https://github.com/ekbb3" target="_blank" rel="noopener">GitHub</a>
+          <!-- <a href="LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Daniel Di · Built with Claude Code</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
