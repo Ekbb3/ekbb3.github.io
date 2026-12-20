@@ -1,2 +1,4 @@
-# Private: master résumé contains phone number — never publish
+# Private files: never published to the public site
+private/
+notes/
 *.pdf
