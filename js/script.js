@@ -10,21 +10,33 @@ const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 10);
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
-// Mobile menu
-const toggle = document.querySelector(".nav-toggle");
-const links = document.querySelector(".nav-links");
-toggle.addEventListener("click", () => {
-  const open = links.classList.toggle("open");
-  toggle.classList.toggle("open", open);
-  toggle.setAttribute("aria-expanded", String(open));
-});
-links.querySelectorAll("a").forEach((a) =>
-  a.addEventListener("click", () => {
-    links.classList.remove("open");
-    toggle.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-  })
+// Highlight current section in nav
+const navLinks = [...document.querySelectorAll(".nav-links a")];
+const sections = navLinks.map((a) => document.querySelector(a.getAttribute("href")));
+const spy = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+    });
+  },
+  { rootMargin: "-45% 0px -50% 0px" }
 );
+sections.forEach((s) => s && spy.observe(s));
+
+// Copy email
+const copyBtn = document.querySelector(".copy");
+if (copyBtn) {
+  copyBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(copyBtn.dataset.email);
+      copyBtn.textContent = "Copied ✓";
+    } catch {
+      copyBtn.textContent = copyBtn.dataset.email;
+    }
+    setTimeout(() => (copyBtn.textContent = "Copy address"), 2000);
+  });
+}
 
 // Reveal on scroll
 const io = new IntersectionObserver(
@@ -36,6 +48,6 @@ const io = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12 }
+  { threshold: 0.1 }
 );
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
